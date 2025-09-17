@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(122, 122, 237);
+    height: 100vh;
+}
+h1{
+    color: white;
+    padding: 20px;
+}
+
+.quix_container,
+.result_container{
+    background-color: rgb(244, 244, 244);
+    width: 400px;
+    border-radius: 10px;
+    box-shadow:0 0 10px 2px rgba(100, 100, 100, 0.1) ;
+}
+.quiz_header{
+    padding: 10px;
+}
+h2{
+    padding: 10px;
+    text-transform: capitalize;
+   
+    font-size: 16px;
+}
+ul{
+    list-style-type: none;
+}
+ul li{
+    font-size: 16px;
+    margin: 10px 0;
+}
+ul li label{
+    cursor: pointer;
+   
+}
+.actions{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+.actions button{
+    background-color: rgb(70, 192, 245);
+    border: none;   
+    width: 50%;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 10px;
+}
+#prev{
+    background-color: rgb(126, 126, 126);
+}
+#submit{
+    display: none ;
+   
+}
+.result_container{
+    display: none;
+}
+/* #reload{
+    display: none;
+}
+#showsAns{
+    display: none;
+} */
+.correct{
+    background-color: rgb(117, 228, 117);
+    padding: 0 10px;
+}
+.wrong{
+    background-color: rgb(228, 117, 117);
+    padding: 0 10px;
+}
