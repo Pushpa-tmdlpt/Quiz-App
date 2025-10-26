@@ -49,8 +49,6 @@ let quizData = [
     },
 ]
 
-
-
 let quiz = document.getElementById(`quiz`);
 let result = document.getElementById(`result`);
 
@@ -177,3 +175,13 @@ function loadAnswers(){
     
 
 }
+
+
+
+
+
+
+
+
+//----------------------------------------
+
